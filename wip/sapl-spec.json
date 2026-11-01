@@ -1,0 +1,17 @@
+{
+ "folder": "brazil-birigui-city-law",
+ "host": "sapl.birigui.sp.leg.br",
+ "city": "Birigui",
+ "uf": "SP",
+ "code": "BR-SP-BIRIGUI",
+ "slug": "brazil-birigui-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "birigui.sp.leg.br",
+ "laws": true,
+ "norma": 7941,
+ "ta": 243,
+ "lom_date": "1990-04-05",
+ "lom_year": 1990,
+ "lom_label": "Lei Orgânica do Município de Birigui, de 5 de abril de 1990",
+ "lom_title": "Lei Orgânica do Município de Birigui"
+}
