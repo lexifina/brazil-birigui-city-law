@@ -1,0 +1,21 @@
+{
+ "corpus": "br/sao-paulo/birigui/acts",
+ "path": "brazil/sao-paulo/birigui/acts",
+ "acts": 1,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Birigui (SAPL)",
+ "name": "Birigui",
+ "code": "BR-SP-BIRIGUI",
+ "language": "pt",
+ "coverage": "1 acts, 22 dated versions from 1990-04-05 to 2026-09-15",
+ "history": "in-force",
+ "history_from": "1990-04-05",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Câmara Municipal de Birigui (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
